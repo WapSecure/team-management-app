@@ -41,7 +41,7 @@ export function ConfirmationModal({
 
   return (
     <AlertDialog open={open} onOpenChange={onOpenChange}>
-      <AlertDialogContent className="max-w-md">
+      <AlertDialogContent className="max-w-md mx-4">
         <div className="flex flex-col items-center text-center space-y-4">
           {icon}
           <AlertDialogTitle className="text-gray-900">

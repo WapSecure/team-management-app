@@ -133,6 +133,22 @@
   }
 }
 
+@media (max-width: 768px) {
+  .text-sm-mobile {
+    font-size: 0.875rem;
+  }
+  
+  .text-xs-mobile {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .overflow-x-auto {
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
 .bg-custom-blue {
   background-color: #1659E6;
 }

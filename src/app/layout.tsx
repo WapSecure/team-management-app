@@ -28,10 +28,14 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased bg-gray-50`}>
-        <Navbar />
-        <AdminBanner />
-        <Breadcrumb />
-        {children}
+        <div className="min-h-screen flex flex-col">
+          <Navbar />
+          <AdminBanner />
+          <Breadcrumb />
+          <main className="flex-1">
+            {children}
+          </main>
+        </div>
       </body>
     </html>
   );
